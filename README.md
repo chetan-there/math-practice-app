@@ -1,4 +1,6 @@
 # math-practice-app
 
-Developer 1: chetan-there
-Developer 2: chetan-dev1
+## Developers
+
+- **Developer 1:** [Chetan There (@chetan-there)](https://github.com/chetan-there)
+- **Developer 2:** [@chetan-dev1](https://github.com/chetan-dev1)
