@@ -1,0 +1,19 @@
+[33mcommit 2d9a4f6cd4ea86c210a227d35b3f907115563e01[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mft/md[m[33m, [m[1;31morigin/ft/md[m[33m)[m
+Author: chetan-05 <chetanthere2005@gmail.com>
+Date:   Wed Dec 30 17:19:32 2026 +0530
+
+    proper readme names in format
+
+[1mdiff --git a/README.md b/README.md[m
+[1mindex 0230f46..e814e59 100644[m
+[1m--- a/README.md[m
+[1m+++ b/README.md[m
+[36m@@ -1,4 +1,6 @@[m
+ # math-practice-app[m
+ [m
+[31m-Developer 1: chetan-there[m
+[31m-Developer 2: chetan-dev1[m
+[32m+[m[32m## Developers[m
+[32m+[m
+[32m+[m[32m- **Developer 1:** [Chetan There (@chetan-there)](https://github.com/chetan-there)[m
+[32m+[m[32m- **Developer 2:** [@chetan-dev1](https://github.com/chetan-dev1)[m
