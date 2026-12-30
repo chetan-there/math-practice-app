@@ -1,4 +1,4 @@
-math-practice-app
-Developer 2: chetan-dev1
-===
+# math-practice-app
 
+Developer 1: chetan-there
+Developer 2: chetan-dev1
